@@ -1,0 +1,27 @@
+{
+  "standard_performance": {
+    "tfidf": {
+      "accuracy": 0.9518072289156626,
+      "precision": 0.9530201342281879,
+      "recall": 0.993006993006993,
+      "f1_score": 0.9726027397260274,
+      "total_time": 0.09622764587402344,
+      "time_per_message_ms": 0.5796846136989364
+    },
+    "fasttext": {
+      "accuracy": 0.9578313253012049,
+      "precision": 0.9657534246575342,
+      "recall": 0.986013986013986,
+      "f1_score": 0.9757785467128027,
+      "total_time": 0.13121342658996582,
+      "time_per_message_ms": 0.7904423288552158
+    }
+  },
+  "edge_cases": {
+    "tfidf_correct": 5,
+    "fasttext_correct": 6,
+    "total_cases": 8,
+    "tfidf_accuracy": 0.625,
+    "fasttext_accuracy": 0.75
+  }
+}
